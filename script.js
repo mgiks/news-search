@@ -1,6 +1,7 @@
 /* 
-    The project is supposed to be a simple hmtl/css + js project.
-    So no environment variable resolution, I guess ¯\(ツ)/¯.
+    The project is supposed to be a simple hmtl/css + js project,
+    so no environment variable resolution, I guess ¯\(ツ)/¯.
+    Anyway, the api key's url is https://newsapi.org/.
 */
 const apiKey = "Paste API KEY here";
 const blogContainer = document.getElementById("blogContainer");
