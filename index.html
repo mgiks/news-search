@@ -7,7 +7,29 @@
     <link rel="stylesheet" href="style.css" />
     <script type="module" src="script.js"></script>
   </head>
-  <body>
-    <h1>Hello JS Developers</h1>
+  <body class="page">
+    <header class="header">
+      <nav class="nav">
+        <div class="page__section nav__content">
+          <a href="index.html" class="logo">News.</a>
+
+          <form class="search">
+            <input
+              type="text"
+              placeholder="Search news here..."
+              id="searchInput"
+              class="search__input"
+            />
+            <button id="searchButton" class="search__button">Search</button>
+          </form>
+        </div>
+      </nav>
+    </header>
+
+    <main id="blogContainer" class="page__section blog-container">
+      <div id="loadingSpinner" class="loading-spinner">
+        <div class="loading-spinner__circle"></div>
+      </div>
+    </main>
   </body>
 </html>
